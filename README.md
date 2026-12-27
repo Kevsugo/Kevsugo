@@ -1,222 +1,163 @@
-
-<h1 align="center">Hi there, I'm Kevin Suárez 👋</h1>
-
-<h3 align="center">
-Mechatronics Engineering Student | Embedded Systems | Robotics | Software Development
-</h3>
-
+<h1 align="center">Hi, I'm Kevin Suárez 👋</h1>
+<p align="center"><strong>Mechatronics Engineering Student · Software Development · Embedded Systems · Robotics</strong></p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/kevsugo/">
-    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=Kevin%20Suarez&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <img src="https://img.shields.io/static/v1?label=Location&message=Colombia&color=F4B400&style=for-the-badge" alt="Colombia"/>
-  <img src="https://img.shields.io/static/v1?label=Open%20to&message=Opportunities&color=2EA44F&style=for-the-badge" alt="Open to Opportunities"/>
+  <a href="https://www.linkedin.com/in/kevsugo/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28" /></a>
+  <img src="assets/badges/colombia.svg" alt="Colombia" height="28" />
+  <img src="assets/badges/available.svg" alt="Open to opportunities" height="28" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About me
 
-I am a Mechatronics Engineering student at the University of Pamplona, Colombia, with hands-on academic and research experience in software development, embedded systems, robotics, automation, and intelligent control systems.
+I am a Mechatronics Engineering student at Universidad de Pamplona, Colombia, with hands-on academic and research experience in software development, robotics, embedded systems, automation and intelligent control.
 
-I am passionate about integrating hardware and software to develop practical engineering solutions.
+I am a member of the AgroIngenio student research group (LOGOS). I enjoy integrating hardware and software to build practical engineering solutions.
 
-- 🎓 Mechatronics Engineering — University of Pamplona.
-- 🔬 Student Researcher — AgroIngenio Research Group.
-- 🤖 Interested in robotics, artificial intelligence and embedded systems.
-- 💻 Developing applications using Python, C/C++ and SQL.
-- 🌎 Open to internships, junior positions, freelance projects and remote opportunities.
+- **Education:** Universidad de Pamplona — Mechatronics Engineering (in progress).
+- **Research:** AgroIngenio · LOGOS research group.
+- **Planned academic exchange:** Instituto Tecnológico de Celaya, Mexico.
+- **Availability:** Freelance projects, remote opportunities, junior roles and internships.
 
----
+## Technical skills
 
-## 🛠️ Technical Skills
 
-### Programming Languages
+### Programming & Databases
 
-![Python](https://img.shields.io/static/v1?label=&message=Python&color=3776AB&style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/static/v1?label=&message=C&color=00599C&style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/static/v1?label=&message=C%2B%2B&color=00599C&style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/static/v1?label=&message=SQL&color=336791&style=for-the-badge)
-![MySQL](https://img.shields.io/static/v1?label=&message=MySQL&color=4479A1&style=for-the-badge&logo=mysql&logoColor=white)
+<img src="assets/badges/python.svg" alt="Python" height="28" />
+<img src="assets/badges/c.svg" alt="C" height="28" />
+<img src="assets/badges/cpp.svg" alt="C++" height="28" />
+<img src="assets/badges/sql.svg" alt="SQL" height="28" />
+<img src="assets/badges/mysql.svg" alt="MySQL" height="28" />
 
-### Embedded Systems & Hardware
 
-![Arduino](https://img.shields.io/static/v1?label=&message=Arduino&color=00979D&style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/static/v1?label=&message=ESP32&color=E7352C&style=for-the-badge&logo=espressif&logoColor=white)
-![Raspberry Pi Pico](https://img.shields.io/static/v1?label=&message=Raspberry%20Pi%20Pico&color=A22846&style=for-the-badge&logo=raspberrypi&logoColor=white)
-![RP2040](https://img.shields.io/static/v1?label=&message=RP2040&color=333333&style=for-the-badge)
-![RP2350](https://img.shields.io/static/v1?label=&message=RP2350&color=333333&style=for-the-badge)
+### Embedded Systems
 
-### Artificial Intelligence & Computer Vision
+<img src="assets/badges/arduino.svg" alt="Arduino" height="28" />
+<img src="assets/badges/esp32.svg" alt="ESP32" height="28" />
+<img src="assets/badges/pico.svg" alt="Raspberry Pi Pico" height="28" />
+<img src="assets/badges/rp2040.svg" alt="RP2040" height="28" />
+<img src="assets/badges/rp2350.svg" alt="RP2350" height="28" />
 
-![YOLOv8](https://img.shields.io/static/v1?label=&message=YOLOv8&color=111F68&style=for-the-badge)
-![Computer Vision](https://img.shields.io/static/v1?label=&message=Computer%20Vision&color=5C3EE8&style=for-the-badge)
-![ADALINE](https://img.shields.io/static/v1?label=&message=ADALINE&color=FF6F00&style=for-the-badge)
-![Fuzzy Logic](https://img.shields.io/static/v1?label=&message=Fuzzy%20Logic&color=673AB7&style=for-the-badge)
 
-### Engineering & Simulation
+### Computer Vision & Intelligent Control
 
-![MATLAB](https://img.shields.io/static/v1?label=&message=MATLAB&color=0076A8&style=for-the-badge)
-![Simulink](https://img.shields.io/static/v1?label=&message=Simulink&color=E86F00&style=for-the-badge)
-![LabVIEW](https://img.shields.io/static/v1?label=&message=LabVIEW&color=FFDB00&style=for-the-badge&logo=labview&logoColor=black)
-![Fusion 360](https://img.shields.io/static/v1?label=&message=Fusion%20360&color=F5792A&style=for-the-badge)
-![CAD](https://img.shields.io/static/v1?label=&message=CAD&color=455A64&style=for-the-badge)
+<img src="assets/badges/yolo.svg" alt="YOLOv8" height="28" />
+<img src="assets/badges/vision.svg" alt="Computer Vision" height="28" />
+<img src="assets/badges/adaline.svg" alt="ADALINE" height="28" />
+<img src="assets/badges/fuzzy.svg" alt="Fuzzy Logic" height="28" />
 
-### Development & Data Analysis
 
-![Git](https://img.shields.io/static/v1?label=&message=Git&color=F05032&style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/static/v1?label=&message=GitHub&color=181717&style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/static/v1?label=&message=VS%20Code&color=007ACC&style=for-the-badge)
-![PyQtGraph](https://img.shields.io/static/v1?label=&message=PyQtGraph&color=41CD52&style=for-the-badge)
-![CMake](https://img.shields.io/static/v1?label=&message=CMake&color=064F8C&style=for-the-badge&logo=cmake&logoColor=white)
+### Engineering, CAD & Simulation
 
-### Control Systems & Automation
+<img src="assets/badges/matlab.svg" alt="MATLAB" height="28" />
+<img src="assets/badges/simulink.svg" alt="Simulink" height="28" />
+<img src="assets/badges/labview.svg" alt="LabVIEW" height="28" />
+<img src="assets/badges/fusion.svg" alt="Fusion 360" height="28" />
+<img src="assets/badges/inventor.svg" alt="Inventor" height="28" />
+<img src="assets/badges/solidworks.svg" alt="SolidWorks" height="28" />
+<img src="assets/badges/proteus.svg" alt="Proteus" height="28" />
+<img src="assets/badges/multisim.svg" alt="Multisim" height="28" />
 
-![PID](https://img.shields.io/static/v1?label=&message=PID%20Control&color=1565C0&style=for-the-badge)
-![Adaptive Control](https://img.shields.io/static/v1?label=&message=Adaptive%20Control&color=00897B&style=for-the-badge)
-![Automation](https://img.shields.io/static/v1?label=&message=Automation&color=455A64&style=for-the-badge)
-![Instrumentation](https://img.shields.io/static/v1?label=&message=Instrumentation&color=546E7A&style=for-the-badge)
-![Signal Processing](https://img.shields.io/static/v1?label=&message=Signal%20Processing&color=6A1B9A&style=for-the-badge)
 
----
+### Development & Data
 
-## ⚙️ Engineering Competencies
+<img src="assets/badges/git.svg" alt="Git" height="28" />
+<img src="assets/badges/github.svg" alt="GitHub" height="28" />
+<img src="assets/badges/vscode.svg" alt="VS Code" height="28" />
+<img src="assets/badges/pyqtgraph.svg" alt="PyQtGraph" height="28" />
+<img src="assets/badges/cmake.svg" alt="CMake" height="28" />
 
-- Embedded firmware development.
-- Classical and adaptive control systems.
-- PID control and fuzzy logic.
-- Mathematical modeling and system identification.
-- Digital signal processing.
-- Computer vision and object detection.
-- Industrial automation and instrumentation.
-- Data acquisition and visualization.
-- Mechanical CAD design and prototyping.
-- Hardware and software integration.
-- Experimental testing and performance optimization.
-- Technical documentation and research.
+
+### Control & Automation
+
+<img src="assets/badges/pid.svg" alt="PID Control" height="28" />
+<img src="assets/badges/adaptive.svg" alt="Adaptive Control" height="28" />
+<img src="assets/badges/automation.svg" alt="Automation" height="28" />
+<img src="assets/badges/instrumentation.svg" alt="Instrumentation" height="28" />
+<img src="assets/badges/signals.svg" alt="Signal Processing" height="28" />
+
 
 ---
 
-## 🚀 Featured Projects
+## Engineering competencies
 
-### 🤖 LABSCOUT — Mobile Laboratory Assistant
+- Embedded firmware development and microcontroller communication.
+- Desktop interfaces, data acquisition, visualization and CSV export.
+- Python automation, SQL queries and MySQL databases.
+- Classical and adaptive control, PID and Mamdani fuzzy logic.
+- Mathematical modeling, system identification and digital signal processing.
+- Computer vision, object detection, CAD design and prototyping.
+- Experimental testing, performance optimization and technical documentation.
 
-Collaborative development of a mobile robotic assistant designed for laboratory sample transportation and manipulation.
+## Featured projects
 
-**Technologies:** Python, ESP32, YOLOv8, LabVIEW, fuzzy logic, CAD and embedded control.
+### 🤖 LAB SCOUT — Mobile laboratory assistant
 
-**Key features:**
+Collaborative academic research project focused on laboratory sample transportation and manipulation.
 
-- Real-time computer vision and object detection.
-- Three-degree-of-freedom robotic arm.
-- Distributed embedded architecture.
-- Closed-loop motor speed control.
-- Sensor integration and robotic manipulation.
-- Hardware and software integration.
+**Technologies:** ESP32, ESP32-CAM, Python, YOLOv8, LabVIEW, CAD and fuzzy control.
 
----
+- Mobile platform with tracks and a three-degree-of-freedom robotic arm.
+- Distributed embedded architecture and encoder-based motor speed control.
+- Computer-based vision and object detection using YOLOv8.
+- LabVIEW supervision and fuzzy speed control.
 
-### 🏎️ Winnieh Poo — High-Speed Line Following Robot
+Presented at the XVIII International Congress on Electronics and Advanced Technologies (CIETA 2026). The associated research paper is awaiting official publication.
 
-Development and optimization of a high-speed autonomous line-following robot with adaptive control.
+### 🏎️ Winnieh Poo — High-speed line-following robot
 
-**Technologies:** C, Python, RP2040/RP2350, PID, ADALINE and PyQtGraph.
+Development and experimental optimization of a line follower using embedded systems and adaptive control.
 
-**Key features:**
+**Technologies:** C, Python, Raspberry Pi Pico (RP2040), PID, ADALINE and PyQtGraph.
 
-- 16-channel infrared sensor array.
-- Adaptive control architecture.
-- Multiple inverse motor models.
-- Real-time telemetry and data acquisition.
-- Encoder-based motor speed feedback.
-- Digital signal filtering.
-- Experimental performance optimization.
+- 16 infrared sensors with multiplexed readings and digital filtering.
+- Zone-based PID, ADALINE adaptation and inverse motor models.
+- Encoder feedback and real-time telemetry with CSV export.
 
-**Experimental results:**
-
-| Performance metric | Result |
-| :--- | :---: |
+| Experimental metric | Result |
+| --- | ---: |
 | Initial lap time | 10.8 s |
-| Best recorded lap time | 6.5 s |
-| Lap time reduction | 39.8% |
+| Best recorded test lap | 6.5 s |
+| Lap time reduction | **39.8%** |
 
-**Status:** Ongoing development and optimization.
+These values correspond to development tests.
 
----
-
-### 🌡️ Automated Tank Level & Temperature Control
+### 🌡️ Automated tank level and temperature control
 
 Experimental process control system for liquid level and temperature regulation.
 
-**Technologies:** MATLAB, Simulink, instrumentation, data acquisition and PI control.
+**Technologies:** MATLAB, digital PI control, instrumentation and data acquisition.
 
-**Key features:**
-
-- Mathematical modeling and system identification.
-- Digital controller implementation.
-- Experimental response analysis.
-- Closed-loop process regulation.
-- Sensor integration and instrumentation.
-- Controller performance evaluation.
+- Mathematical modeling and experimental system identification.
+- Discrete PI controller design using the Tustin transformation.
+- Analysis of transient and steady-state behavior.
 
 ---
 
-## 🔬 Research & Academic Activities
+## Research & academic activities
 
-- **Student Researcher** — AgroIngenio Research Group.
-- **Speaker** — XVIII International Congress on Electronics and Advanced Technologies (CIETA).
-- **Attendee** — XVII International Congress on Electronics and Advanced Technologies (CIETA).
-- **Participant** — XIX Robotics Olympics.
+- Student researcher — AgroIngenio, LOGOS research group.
+- Speaker — XVIII CIETA, October 2026.
+- Participant — XIX Robotics Olympics, high-speed line follower, December 2026.
+- CAD microcredential — Universidad de Pamplona, 2025.
+- Attendee — XVII CIETA, May 2025.
 
----
+## Services & professional interests
 
-## 🎯 Professional Interests
+I am available for small, well-scoped projects involving Python automation, desktop applications, MySQL databases, embedded programming, technical data analysis and CAD modeling.
 
-- Embedded Systems Engineering.
-- Software and Firmware Development.
-- Robotics and Autonomous Systems.
-- Industrial Automation.
-- Artificial Intelligence and Computer Vision.
-- Intelligent and Adaptive Control.
-- Research and Development (R&D).
-- Engineering Design and Prototyping.
+I am also interested in robotics, intelligent control, industrial automation, computer vision and research collaborations.
 
----
+## Explore my work
 
-## 📂 GitHub Portfolio
+[Browse my GitHub repositories](https://github.com/Kevsugo?tab=repositories)
 
-Explore my repositories to discover my engineering projects, software implementations, experimental developments and technical documentation.
+## Let's connect
 
 <p align="center">
-  <a href="https://github.com/Kevsugo?tab=repositories">
-    <img src="https://img.shields.io/static/v1?label=GitHub&message=Explore%20Repositories&color=24292F&style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories"/>
-  </a>
+  <a href="https://www.linkedin.com/in/kevsugo/"><img src="assets/badges/connect.svg" alt="Connect on LinkedIn" height="28" /></a>
+  <a href="https://github.com/Kevsugo"><img src="assets/badges/follow.svg" alt="GitHub profile" height="28" /></a>
 </p>
 
----
-
-## 🤝 Let's Connect
-
-I am interested in collaborating on engineering, software development, robotics, automation and research projects.
-
-I am open to internships, junior positions, freelance projects and remote opportunities.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kevsugo/">
-    <img src="https://img.shields.io/static/v1?label=Connect%20on&message=LinkedIn&color=0A66C2&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Kevsugo">
-    <img src="https://img.shields.io/static/v1?label=Follow%20on&message=GitHub&color=24292F&style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Engineering solutions through the integration of hardware, software and intelligent systems.</i>
-</p>
-
-<p align="center">
-  <b>Kevin Zahir Suárez Goyeneche</b><br/>
-  Mechatronics Engineering Student | Colombia
-</p>
+<p align="center"><em>Integrating hardware, software and intelligent systems to solve engineering problems.</em></p>

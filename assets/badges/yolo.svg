@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="30" viewBox="0 0 90 30" role="img" aria-label="YOLOv8">
+<title>YOLOv8</title>
+<rect width="90" height="30" rx="5" fill="#3D40B4"/>
+<text x="45.0" y="19.5" fill="#FFFFFF" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".3">YOLOV8</text>
+</svg>
